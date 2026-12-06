@@ -1,0 +1,5 @@
+# Reasoning-effort slider bundle: the Host half is inert; the Client half
+# replaces the composer's model seat with a slider for the reasoning effort.
+- insert:
+    - id: reasoning-slider
+      name: 'dsh-reasoning-slider'

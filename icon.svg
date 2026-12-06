@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="reasoning-track" x1="6" y1="0" x2="30" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4D6BFE"/>
+      <stop offset="0.55" stop-color="#6C5CE7"/>
+      <stop offset="1" stop-color="#B06CFF"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="17" width="24" height="5" rx="2.5" fill="url(#reasoning-track)"/>
+  <circle cx="10.5" cy="19.5" r="1.2" fill="#fff" fill-opacity="0.62"/>
+  <circle cx="18" cy="19.5" r="1.2" fill="#fff" fill-opacity="0.62"/>
+  <circle cx="25" cy="19.5" r="5" fill="#fff" stroke="#4D6BFE" stroke-width="1.5"/>
+</svg>

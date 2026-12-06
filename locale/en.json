@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Reasoning effort slider",
+    "description": "Replaces the reasoning-effort list in the composer model menu with a draggable slider. Levels below the top one use DeepSeek blue; the top level turns into a purple gradient. Pressing the slider enlarges its handle slightly. Open the model button at the bottom right of the composer, choose Reasoning effort, then drag. This replaces DSH's built-in model seat, so other plugins' contributions to the model menu's label and options seats are not rendered while it is enabled; turning the plugin off restores the built-in menu.",
+    "detail": "docs/DETAIL.md"
+  }
+}
