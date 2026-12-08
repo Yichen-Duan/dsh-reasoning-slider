@@ -1,3 +1,4 @@
+![Uploading IMG_SEGMENT_20261206_192202.png…]()
 # Reasoning effort slider
 
 Replaces the reasoning-effort list inside the composer's model menu with a
